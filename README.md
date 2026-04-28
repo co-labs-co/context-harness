@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/co-labs-co-context-harness-badge.png)](https://mseep.ai/app/co-labs-co-context-harness)
+
 # ContextHarness
 
 A CLI framework for AI-assisted development with context preservation.
